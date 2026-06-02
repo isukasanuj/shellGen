@@ -55,7 +55,7 @@ Python 3 PTY, Python 2 PTY, script utility, Socat full PTY, rlwrap quick fix, pw
 ### Install & Run
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/shellgen.git
+git clone https://github.com/isukasanuj/shellgen.git
 cd shellgen
 npm install
 npm run dev
